@@ -237,4 +237,4 @@ See [docs/release-plan-v0.2.1.md](docs/release-plan-v0.2.1.md) for the current
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MITNC-1.0 License. See [LICENSE](LICENSE).
